@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+        fist     1.0000    1.0000    1.0000         6
+     neutral     1.0000    1.0000    1.0000        10
+        palm     1.0000    1.0000    1.0000         3
+       peace     1.0000    1.0000    1.0000         5
+       three     1.0000    1.0000    1.0000         5
+
+    accuracy                         1.0000        29
+   macro avg     1.0000    1.0000    1.0000        29
+weighted avg     1.0000    1.0000    1.0000        29
